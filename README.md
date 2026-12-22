@@ -2,7 +2,7 @@
 
 > 一项有益的工作，在夜里十一点五十分完成了。谁说它也必须在这一分钟抵达？
 
-连载初稿 · 17 卷已有正文 · 128 章 · 正文 251,661 汉字 · 目标 1,000,000 汉字（25.17%）
+连载初稿 · 19 卷已有正文 · 151 章 · 正文 306,606 汉字 · 目标 1,000,000 汉字（30.66%）
 
 [从第一章读起](manuscript/01/01.md)　·　[按问题选章](GUIDE.md)　·　[半夜醒了，先读这一页](manuscript/04/01.md)　·　[下载离线电子书](https://github.com/Auromix/hou-shidai-renlei-shuimian-qishilu/raw/refs/heads/main/book.epub)
 
@@ -180,7 +180,11 @@
 - 04　[夜半那一声钟到底响没响](manuscript/14/04.md)
 - 05　[去汴京买一盆洗脸水](manuscript/14/05.md)
 - 06　[孩子睡着了，算守过岁吗](manuscript/14/06.md)
-- 07　[焚膏继晷的学生笑了](manuscript/14/07.md)
+- 07　[学生笑了，先生还在灯下](manuscript/14/07.md)
+- 08　[午觉醒来，茶给谁喝](manuscript/14/08.md)
+- 09　[让舟子说完最后一句](manuscript/14/09.md)
+- 10　[宝玉睡着以后，针走了多少路](manuscript/14/10.md)
+- 11　[伸手去取笔，梦已经走了](manuscript/14/11.md)
 
 ## 卷 15　梦醒以后留下什么
 
@@ -191,6 +195,10 @@
 - 05　[噩梦的单位是星期四](manuscript/15/05.md)
 - 06　[那段没有播出的录音](manuscript/15/06.md)
 - 07　[姐姐梦见了，弟弟没有](manuscript/15/07.md)
+- 08　[灵感到站以后还要走多远](manuscript/15/08.md)
+- 09　[如果把画面关掉](manuscript/15/09.md)
+- 10　[全城昨晚都在赶车吗](manuscript/15/10.md)
+- 11　[听我讲完，别替我收尾](manuscript/15/11.md)
 
 ## 卷 16　明天开门的公司
 
@@ -201,11 +209,32 @@
 - 05　[留给夜猫子的一扇门](manuscript/16/05.md)
 - 06　[林师傅请了五天假](manuscript/16/06.md)
 - 07　[少上一天班的四种办法](manuscript/16/07.md)
+- 08　[一夜没有响过的电话](manuscript/16/08.md)
+- 09　[谁坐在自动按钮的背后](manuscript/16/09.md)
+- 10　[征集一个坏消息](manuscript/16/10.md)
+- 11　[脑子里还有一间分店](manuscript/16/11.md)
+- 12　[用不着知道大家几点睡着](manuscript/16/12.md)
+- 13　[明天早上八点半开门](manuscript/16/13.md)
+
+## 卷 17　一座城的二十四小时
+
+- 01　[十二点，收音机里有个人在刷牙](manuscript/17/01.md)
+- 02　[十四点，扫帚停在一棵树下](manuscript/17/02.md)
+
+## 卷 18　睡眠研究的证据
+
+- 01　[还给标题五个被删掉的词](manuscript/18/01.md)
 
 ## 卷 19　疲惫和困倦之间
 
 - 01　[录音里有六个「累」字](manuscript/19/01.md)
 - 02　[请把昨天也录进去](manuscript/19/02.md)
+- 03　[让大脑把一件事讲完](manuscript/19/03.md)
+- 04　[我曾经很喜欢这份工作](manuscript/19/04.md)
+- 05　[担心从一件事走到另一件事](manuscript/19/05.md)
+- 06　[半夜突然醒来，心跳得快极了](manuscript/19/06.md)
+- 07　[门已关好，疑问还在](manuscript/19/07.md)
+- 08　[唱片翻面以后](manuscript/19/08.md)
 
 ## 关于这份书稿
 
