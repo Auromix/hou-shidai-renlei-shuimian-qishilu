@@ -10,7 +10,7 @@
 
 A fantasy novel. Forty-one years after the last AI voice fell silent, the city of Yujin still sets tomorrow in type each night. A proofreader receives a letter from her dead father. When she wakes, will she come and meet him at the ferry?
 
-中文初稿已完成 · 英文连载中　·　中文 425 章，1,039,387 个正文汉字　·　英文 132 章，281,767 词
+中文初稿已完成 · 英文连载中　·　中文 425 章，1,039,387 个正文汉字　·　英文 182 章，394,233 词
 
 [开始阅读](zh/01/01.md)　·　[Read in English](en/01/01.md)　·　[中英对照电子书 / Parallel EPUB](https://github.com/Auromix/sleep-in-the-aftertime/raw/refs/heads/main/book.epub)
 
@@ -32,8 +32,8 @@ The Chinese manuscript is complete in sixteen volumes. The parallel edition foll
 | 03 | [鱼腹上的月亮](zh/03/01.md) | [The Moon on a Fish’s Belly](en/03/01.md) | 27 |
 | 04 | [夜航人的先钱](zh/04/01.md) | [An Advance for the Night Boat](en/04/01.md) | 33 |
 | 05 | [百井港](zh/05/01.md) | [Hundred Wells Harbor](en/05/01.md) | 22 |
-| 06 | [吃盐的戏班](zh/06/01.md) | The Salt-Eating Troupe | 23 |
-| 07 | [替人睡觉的行当](zh/07/01.md) | Sleep for Hire | 27 |
+| 06 | [吃盐的戏班](zh/06/01.md) | [The Salt-Eating Troupe](en/06/01.md) | 23 |
+| 07 | [替人睡觉的行当](zh/07/01.md) | [Sleep for Hire](en/07/01.md) | 27 |
 | 08 | [满城借火](zh/08/01.md) | A City in Search of a Flame | 33 |
 | 09 | [长喉](zh/09/01.md) | The Long Throat | 22 |
 | 10 | [两个父亲的冬天](zh/10/01.md) | A Winter of Two Fathers | 22 |
@@ -195,59 +195,59 @@ The Chinese manuscript is complete in sixteen volumes. The parallel edition foll
 
 ## 06　吃盐的戏班 · The Salt-Eating Troupe
 
-- 01　[掰开莲子见一对人](zh/06/01.md)
-- 02　[香三娘有一副好嗓子](zh/06/02.md)
-- 03　[多唱一字，罚鸭一只](zh/06/03.md)
-- 04　[后台的孩子](zh/06/04.md)
-- 05　[你往前走，马就小了](zh/06/05.md)
-- 06　[穿靴子的人](zh/06/06.md)
-- 07　[谢师的筵席](zh/06/07.md)
-- 08　[纸灰](zh/06/08.md)
-- 09　[一斤二十六两](zh/06/09.md)
-- 10　[渡口下面的渡口](zh/06/10.md)
-- 11　[整匹布](zh/06/11.md)
-- 12　[布头上的耳朵](zh/06/12.md)
-- 13　[两个容不下的孩子](zh/06/13.md)
-- 14　[我们那儿来了个女人](zh/06/14.md)
-- 15　[睡过去便有一间屋](zh/06/15.md)
-- 16　[两文钱](zh/06/16.md)
-- 17　[这一家人用三碗水](zh/06/17.md)
-- 18　[给夫人称三两生姜](zh/06/18.md)
-- 19　[旧纸坊的午课](zh/06/19.md)
-- 20　[一条会飞的鲤鱼](zh/06/20.md)
-- 21　[不好看的舞](zh/06/21.md)
-- 22　[城头嫁女](zh/06/22.md)
-- 23　[咸过了这一天](zh/06/23.md)
+- 01　[掰开莲子见一对人](zh/06/01.md)　·　[Split a Lotus Seed and See a Pair](en/06/01.md)
+- 02　[香三娘有一副好嗓子](zh/06/02.md)　·　[Third Lady Xiang Has a Fine Voice](en/06/02.md)
+- 03　[多唱一字，罚鸭一只](zh/06/03.md)　·　[One Word Too Many, a Fine of One Duck](en/06/03.md)
+- 04　[后台的孩子](zh/06/04.md)　·　[The Children Backstage](en/06/04.md)
+- 05　[你往前走，马就小了](zh/06/05.md)　·　[Walk Forward and the Horse Gets Smaller](en/06/05.md)
+- 06　[穿靴子的人](zh/06/06.md)　·　[The Man in the Boots](en/06/06.md)
+- 07　[谢师的筵席](zh/06/07.md)　·　[A Feast in Gratitude to the Master](en/06/07.md)
+- 08　[纸灰](zh/06/08.md)　·　[Paper Ash](en/06/08.md)
+- 09　[一斤二十六两](zh/06/09.md)　·　[Twenty-Six Ounces to the Pound](en/06/09.md)
+- 10　[渡口下面的渡口](zh/06/10.md)　·　[The Ferry Under the Ferry](en/06/10.md)
+- 11　[整匹布](zh/06/11.md)　·　[A Whole Bolt of Cloth](en/06/11.md)
+- 12　[布头上的耳朵](zh/06/12.md)　·　[The Ear on the End of the Cloth](en/06/12.md)
+- 13　[两个容不下的孩子](zh/06/13.md)　·　[Two Children There Was No Room For](en/06/13.md)
+- 14　[我们那儿来了个女人](zh/06/14.md)　·　[A Woman Came to Our Place](en/06/14.md)
+- 15　[睡过去便有一间屋](zh/06/15.md)　·　[Fall Asleep and There’s a Room](en/06/15.md)
+- 16　[两文钱](zh/06/16.md)　·　[Two Coppers](en/06/16.md)
+- 17　[这一家人用三碗水](zh/06/17.md)　·　[Three Bowls of Water for This Family](en/06/17.md)
+- 18　[给夫人称三两生姜](zh/06/18.md)　·　[Three Ounces of Fresh Ginger for My Wife](en/06/18.md)
+- 19　[旧纸坊的午课](zh/06/19.md)　·　[Noon Lesson at the Old Paper Mill](en/06/19.md)
+- 20　[一条会飞的鲤鱼](zh/06/20.md)　·　[A Carp That Could Fly](en/06/20.md)
+- 21　[不好看的舞](zh/06/21.md)　·　[A Very Ugly Dance](en/06/21.md)
+- 22　[城头嫁女](zh/06/22.md)　·　[A Bride from the City Wall](en/06/22.md)
+- 23　[咸过了这一天](zh/06/23.md)　·　[Salt to See the Day Out](en/06/23.md)
 
 ## 07　替人睡觉的行当 · Sleep for Hire
 
-- 01　[抱紧你家的东西](zh/07/01.md)
-- 02　[赶着一只瞌睡去听审](zh/07/02.md)
-- 03　[留个耳朵在家](zh/07/03.md)
-- 04　[她的夜里有几个客人](zh/07/04.md)
-- 05　[给老相公估个价](zh/07/05.md)
-- 06　[跟她讲个没完的故事](zh/07/06.md)
-- 07　[七只草席](zh/07/07.md)
-- 08　[不许欠明天的肉](zh/07/08.md)
-- 09　[两个春卷](zh/07/09.md)
-- 10　[两条手臂的力气](zh/07/10.md)
-- 11　[夜深有人等你交班](zh/07/11.md)
-- 12　[牛皮封的，白纸封的](zh/07/12.md)
-- 13　[掘井人睡过的地方](zh/07/13.md)
-- 14　[一斤豆腐](zh/07/14.md)
-- 15　[上工去](zh/07/15.md)
-- 16　[那条狗现在多重](zh/07/16.md)
-- 17　[早知道养猫了](zh/07/17.md)
-- 18　[十分好看的小字](zh/07/18.md)
-- 19　[老百姓](zh/07/19.md)
-- 20　[脚板朝下](zh/07/20.md)
-- 21　[养完大的养小的](zh/07/21.md)
-- 22　[你们都别喊师父](zh/07/22.md)
-- 23　[日子过得好快](zh/07/23.md)
-- 24　[一颗松子落地](zh/07/24.md)
-- 25　[我的猪笼花](zh/07/25.md)
-- 26　[这是你第三回说不要](zh/07/26.md)
-- 27　[说一声我在](zh/07/27.md)
+- 01　[抱紧你家的东西](zh/07/01.md)　·　[Hold Your Things Tight](en/07/01.md)
+- 02　[赶着一只瞌睡去听审](zh/07/02.md)　·　[Taking a Nap to a Hearing](en/07/02.md)
+- 03　[留个耳朵在家](zh/07/03.md)　·　[Leave an Ear at Home](en/07/03.md)
+- 04　[她的夜里有几个客人](zh/07/04.md)　·　[How Many Guests in Her Night](en/07/04.md)
+- 05　[给老相公估个价](zh/07/05.md)　·　[Put a Price on the Old Husband](en/07/05.md)
+- 06　[跟她讲个没完的故事](zh/07/06.md)　·　[Tell Her a Story That Never Ends](en/07/06.md)
+- 07　[七只草席](zh/07/07.md)　·　[Seven Straw Mats](en/07/07.md)
+- 08　[不许欠明天的肉](zh/07/08.md)　·　[No Running Up Debts Against Tomorrow’s Meat](en/07/08.md)
+- 09　[两个春卷](zh/07/09.md)　·　[Two Spring Rolls](en/07/09.md)
+- 10　[两条手臂的力气](zh/07/10.md)　·　[The Strength of Two Arms](en/07/10.md)
+- 11　[夜深有人等你交班](zh/07/11.md)　·　[Somebody’s Waiting for You to Take Over Late at Night](en/07/11.md)
+- 12　[牛皮封的，白纸封的](zh/07/12.md)　·　[One in Brown Paper, One in White](en/07/12.md)
+- 13　[掘井人睡过的地方](zh/07/13.md)　·　[Where the Well Diggers Slept](en/07/13.md)
+- 14　[一斤豆腐](zh/07/14.md)　·　[A Pound of Bean Curd](en/07/14.md)
+- 15　[上工去](zh/07/15.md)　·　[Off to Work](en/07/15.md)
+- 16　[那条狗现在多重](zh/07/16.md)　·　[How Much Does That Dog Weigh Now](en/07/16.md)
+- 17　[早知道养猫了](zh/07/17.md)　·　[Should Have Kept a Cat](en/07/17.md)
+- 18　[十分好看的小字](zh/07/18.md)　·　[Very Pretty Little Letters](en/07/18.md)
+- 19　[老百姓](zh/07/19.md)　·　[Ordinary People](en/07/19.md)
+- 20　[脚板朝下](zh/07/20.md)　·　[Feet Facing Down](en/07/20.md)
+- 21　[养完大的养小的](zh/07/21.md)　·　[Raise the Big Ones, Then Raise the Little Ones](en/07/21.md)
+- 22　[你们都别喊师父](zh/07/22.md)　·　[None of You Call Me Master](en/07/22.md)
+- 23　[日子过得好快](zh/07/23.md)　·　[How Fast the Days Go](en/07/23.md)
+- 24　[一颗松子落地](zh/07/24.md)　·　[A Pine Nut Hits the Ground](en/07/24.md)
+- 25　[我的猪笼花](zh/07/25.md)　·　[My Pitcher Plant](en/07/25.md)
+- 26　[这是你第三回说不要](zh/07/26.md)　·　[That’s the Third Time You’ve Said No](en/07/26.md)
+- 27　[说一声我在](zh/07/27.md)　·　[Say I’m Here](en/07/27.md)
 
 ## 08　满城借火 · A City in Search of a Flame
 
