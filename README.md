@@ -10,7 +10,7 @@
 
 A fantasy novel. Forty-one years after the last AI fell silent, the city of Yujin still sets tomorrow in type each night. A proofreader receives a letter from her dead father. When she wakes, will she come and meet him at the ferry?
 
-中文初稿完稿 · 英文连载中　·　中文 425 章，1,039,387 个正文汉字　·　英文 2 章，5,146 词
+中文初稿完稿 · 英文连载中　·　中文 425 章，1,039,387 个正文汉字　·　英文 7 章，18,335 词
 
 [开始阅读](zh/01/01.md)　·　[Read in English](en/01/01.md)　·　[中英对照电子书 / Parallel EPUB](https://github.com/Auromix/hou-shidai-renlei-shuimian-qishilu/raw/refs/heads/main/book.epub)
 
@@ -26,11 +26,11 @@ The Chinese manuscript is complete in sixteen volumes. The parallel edition foll
 
 - 01　[七分钟](zh/01/01.md)　·　[Seven Minutes](en/01/01.md)
 - 02　[过江钱](zh/01/02.md)　·　[The Price of a Crossing](en/01/02.md)
-- 03　[另一个领薪水的人](zh/01/03.md)
-- 04　[半夜来赎当的人](zh/01/04.md)
-- 05　[先河今夜没睡好](zh/01/05.md)
-- 06　[宁可少一行](zh/01/06.md)
-- 07　[早饭摊上的小官司](zh/01/07.md)
+- 03　[另一个领薪水的人](zh/01/03.md)　·　[Someone Else on the Payroll](en/01/03.md)
+- 04　[半夜来赎当的人](zh/01/04.md)　·　[A Pawn Redeemed at Midnight](en/01/04.md)
+- 05　[先河今夜没睡好](zh/01/05.md)　·　[A Bad Night for the First River](en/01/05.md)
+- 06　[宁可少一行](zh/01/06.md)　·　[Better a Line Short](en/01/06.md)
+- 07　[早饭摊上的小官司](zh/01/07.md)　·　[A Small Dispute at the Breakfast Stall](en/01/07.md)
 - 08　[十七号的借宿客](zh/01/08.md)
 - 09　[新人下锅](zh/01/09.md)
 - 10　[亲事不成](zh/01/10.md)
