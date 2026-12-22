@@ -10,7 +10,7 @@
 
 A fantasy novel. Forty-one years after the last AI fell silent, the city of Yujin still sets tomorrow in type each night. A proofreader receives a letter from her dead father. When she wakes, will she come and meet him at the ferry?
 
-连载中　·　中文 64 章，165,724 个正文汉字　·　英文 2 章，5,146 词
+连载中　·　中文 77 章，195,489 个正文汉字　·　英文 2 章，5,146 词
 
 [开始阅读](zh/01/01.md)　·　[Read in English](en/01/01.md)　·　[中英对照电子书 / Parallel EPUB](https://github.com/Auromix/hou-shidai-renlei-shuimian-qishilu/raw/refs/heads/main/book.epub)
 
@@ -90,6 +90,19 @@ The novel is in progress. English chapters appear as they are translated. The pa
 - 12　[有人肯听的那一半](zh/03/12.md)
 - 13　[纸短](zh/03/13.md)
 - 14　[灯火最远的一家](zh/03/14.md)
+- 15　[临时同屋](zh/03/15.md)
+- 16　[公鸡楼上没有鸡](zh/03/16.md)
+- 17　[手脚伶俐](zh/03/17.md)
+- 18　[阿红卖月](zh/03/18.md)
+- 19　[挂在半空的那一班](zh/03/19.md)
+- 20　[只有一盏不亮](zh/03/20.md)
+- 21　[夜半来客](zh/03/21.md)
+- 22　[借给明天的门](zh/03/22.md)
+- 23　[给她雇个伙计](zh/03/23.md)
+- 24　[鱼翻身](zh/03/24.md)
+- 25　[鱼腹上的月亮](zh/03/25.md)
+- 26　[人家问过我了](zh/03/26.md)
+- 27　[天快亮啦](zh/03/27.md)
 
 ---
 
