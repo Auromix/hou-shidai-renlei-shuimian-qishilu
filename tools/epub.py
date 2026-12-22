@@ -94,8 +94,16 @@ def build():
             files[name]=chapter(v,n,title,src)
             toc.append(f'<li><a href="{name}">{n}　{escape(title)}</a></li>')
         toc.append('</ol></li>')
+    if (ROOT/'READING.md').is_file():
+        text=(ROOT/'READING.md').read_text(encoding='utf-8')
+        parts=['<h1>带着问题选书</h1>']
+        for line in text.splitlines()[1:]:
+            if line.startswith('## '):parts.append('<h2>'+inline(line[3:])+'</h2>')
+            elif line.strip():parts.append('<p>'+inline(line)+'</p>')
+        files['reading.xhtml']=page('带着问题选书','\n'.join(parts))
+        toc.append('<li><a href="reading.xhtml"><strong>附录　带着问题选书</strong></a></li>')
     files['nav.xhtml']=page('目录','\n'.join(toc)+'</ol></nav>')
-    order=['title.xhtml','intro.xhtml','nav.xhtml']+[p for p in files if p.startswith('ch')]
+    order=['title.xhtml','intro.xhtml','nav.xhtml']+[p for p in files if p.startswith('ch') or p=='reading.xhtml']
     manifest=['<item id="css" href="style.css" media-type="text/css"/>']
     spine=[]
     for name in order:
