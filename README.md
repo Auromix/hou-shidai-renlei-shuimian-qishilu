@@ -10,15 +10,15 @@
 
 A fantasy novel. Forty-one years after the last AI voice fell silent, the city of Yujin still sets tomorrow in type each night. A proofreader receives a letter from her dead father. When she wakes, will she come and meet him at the ferry?
 
-中文初稿已完成 · 英文连载中　·　中文 425 章，1,039,387 个正文汉字　·　英文 394 章，860,027 词
+中英双语初稿已完成　·　中文 425 章，1,039,387 个正文汉字　·　英文 425 章，920,053 词
 
 [开始阅读](zh/01/01.md)　·　[Read in English](en/01/01.md)　·　[中英对照电子书 / Parallel EPUB](https://github.com/Auromix/sleep-in-the-aftertime/raw/refs/heads/main/book.epub)
 
-[中文全本 EPUB](https://github.com/Auromix/sleep-in-the-aftertime/raw/refs/heads/main/zh.epub)
+[中文全本 EPUB](https://github.com/Auromix/sleep-in-the-aftertime/raw/refs/heads/main/zh.epub)　·　[English EPUB](https://github.com/Auromix/sleep-in-the-aftertime/raw/refs/heads/main/en.epub)
 
-中文十六卷已完稿。英文按章刊出，中英对照电子书收录已有英译的连续章节。
+全书十六卷，中英逐段对照，共 17,611 组正文。每章页首与页尾均可切换语言。
 
-The Chinese manuscript is complete in sixteen volumes. The parallel edition follows the English serial, chapter by chapter.
+All sixteen volumes are available in both languages. The parallel EPUB pairs 17,611 Chinese paragraphs with their English translations. Switch languages at the top or bottom of any chapter on GitHub.
 
 [创作与研究札记 / Notes on the Novel](NOTES.md)　含剧透 · Contains spoilers
 
@@ -42,7 +42,7 @@ The Chinese manuscript is complete in sixteen volumes. The parallel edition foll
 | 13 | [七日之前的通缉犯](zh/13/01.md) | [Wanted Seven Days Ago](en/13/01.md) | 23 |
 | 14 | [桑园沉没](zh/14/01.md) | [The Mulberry Grounds Go Under](en/14/01.md) | 26 |
 | 15 | [醒字少一横](zh/15/01.md) | [A Stroke Missing from Wake](en/15/01.md) | 29 |
-| 16 | [有些明天来得很迟](zh/16/01.md) | Some Tomorrows Come Late | 31 |
+| 16 | [有些明天来得很迟](zh/16/01.md) | [Some Tomorrows Come Late](en/16/01.md) | 31 |
 
 </details>
 
@@ -487,37 +487,37 @@ The Chinese manuscript is complete in sixteen volumes. The parallel edition foll
 
 ## 16　有些明天来得很迟 · Some Tomorrows Come Late
 
-- 01　[第八天](zh/16/01.md)
-- 02　[死人的门面](zh/16/02.md)
-- 03　[一颗糖](zh/16/03.md)
-- 04　[没熟的果子](zh/16/04.md)
-- 05　[两捆信](zh/16/05.md)
-- 06　[三十七颗钉](zh/16/06.md)
-- 07　[窗口有人](zh/16/07.md)
-- 08　[今夜不上工](zh/16/08.md)
-- 09　[失物](zh/16/09.md)
-- 10　[船票官司](zh/16/10.md)
-- 11　[禁夜](zh/16/11.md)
-- 12　[借你一觉](zh/16/12.md)
-- 13　[到底的客人](zh/16/13.md)
-- 14　[一个字三文](zh/16/14.md)
-- 15　[正好差三堵墙](zh/16/15.md)
-- 16　[三闹钟](zh/16/16.md)
-- 17　[走路来的人](zh/16/17.md)
-- 18　[将来](zh/16/18.md)
-- 19　[笑破一张脸](zh/16/19.md)
-- 20　[吃过饭没有](zh/16/20.md)
-- 21　[钥匙](zh/16/21.md)
-- 22　[巷口两声](zh/16/22.md)
-- 23　[两个半月](zh/16/23.md)
-- 24　[认领](zh/16/24.md)
-- 25　[宝贝](zh/16/25.md)
-- 26　[初一](zh/16/26.md)
-- 27　[例外](zh/16/27.md)
-- 28　[余钱一文](zh/16/28.md)
-- 29　[留白的地方](zh/16/29.md)
-- 30　[有些明天来得很迟](zh/16/30.md)
-- 31　[等你睡醒](zh/16/31.md)
+- 01　[第八天](zh/16/01.md)　·　[The Eighth Day](en/16/01.md)
+- 02　[死人的门面](zh/16/02.md)　·　[A Dead Man’s Shopfront](en/16/02.md)
+- 03　[一颗糖](zh/16/03.md)　·　[A Piece of Candy](en/16/03.md)
+- 04　[没熟的果子](zh/16/04.md)　·　[Fruit Not Yet Ripe](en/16/04.md)
+- 05　[两捆信](zh/16/05.md)　·　[Two Bundles of Letters](en/16/05.md)
+- 06　[三十七颗钉](zh/16/06.md)　·　[Thirty-Seven Nails](en/16/06.md)
+- 07　[窗口有人](zh/16/07.md)　·　[Somebody at the Window](en/16/07.md)
+- 08　[今夜不上工](zh/16/08.md)　·　[No Work Tonight](en/16/08.md)
+- 09　[失物](zh/16/09.md)　·　[Lost Property](en/16/09.md)
+- 10　[船票官司](zh/16/10.md)　·　[The Case of the Ferry Tickets](en/16/10.md)
+- 11　[禁夜](zh/16/11.md)　·　[Barred from Nights](en/16/11.md)
+- 12　[借你一觉](zh/16/12.md)　·　[Lend Me a Sleep](en/16/12.md)
+- 13　[到底的客人](zh/16/13.md)　·　[A Passenger All the Way to the Bottom](en/16/13.md)
+- 14　[一个字三文](zh/16/14.md)　·　[Three Coppers a Character](en/16/14.md)
+- 15　[正好差三堵墙](zh/16/15.md)　·　[Just Three Walls Short](en/16/15.md)
+- 16　[三闹钟](zh/16/16.md)　·　[Three Alarm Clocks](en/16/16.md)
+- 17　[走路来的人](zh/16/17.md)　·　[The One Who Came on Foot](en/16/17.md)
+- 18　[将来](zh/16/18.md)　·　[A Future](en/16/18.md)
+- 19　[笑破一张脸](zh/16/19.md)　·　[Laughing Your Face in Two](en/16/19.md)
+- 20　[吃过饭没有](zh/16/20.md)　·　[Had Your Dinner Yet?](en/16/20.md)
+- 21　[钥匙](zh/16/21.md)　·　[Keys](en/16/21.md)
+- 22　[巷口两声](zh/16/22.md)　·　[Two Calls at the End of the Lane](en/16/22.md)
+- 23　[两个半月](zh/16/23.md)　·　[Two and a Half Months](en/16/23.md)
+- 24　[认领](zh/16/24.md)　·　[A Claim](en/16/24.md)
+- 25　[宝贝](zh/16/25.md)　·　[Baby](en/16/25.md)
+- 26　[初一](zh/16/26.md)　·　[New Year’s Day](en/16/26.md)
+- 27　[例外](zh/16/27.md)　·　[An Exception](en/16/27.md)
+- 28　[余钱一文](zh/16/28.md)　·　[One Copper Left Over](en/16/28.md)
+- 29　[留白的地方](zh/16/29.md)　·　[Space Left Blank](en/16/29.md)
+- 30　[有些明天来得很迟](zh/16/30.md)　·　[Some Tomorrows Are a Long Time Coming](en/16/30.md)
+- 31　[等你睡醒](zh/16/31.md)　·　[When You Wake](en/16/31.md)
 
 ---
 
