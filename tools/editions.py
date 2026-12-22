@@ -1,5 +1,5 @@
 """Create single-language reading editions from the same verified manuscripts."""
-import sys,io,zipfile,datetime,html,uuid,os,posixpath
+import sys,io,zipfile,datetime,html,posixpath
 from pathlib import Path
 from xml.etree import ElementTree as ET
 from build import data,VOLUME,TITLE,EN,SUB,CSS
@@ -30,7 +30,7 @@ def make(rows,lang,out):
         nav.append('</ol></li>')
     items['nav']=page(toc,''.join(nav)+'</ol></nav>')
     mod=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
-    uid=uuid.uuid5(uuid.NAMESPACE_URL,'https://github.com/Auromix/hou-shidai-renlei-shuimian-qishilu/'+lang)
+    uid={'en': 'fad0bd8a-8fb8-5524-be1b-2bc2e28308fe', 'zh': 'f168d73b-333f-5661-9a55-f9fbeed89aa6'}[lang]
     package=f'<?xml version="1.0" encoding="utf-8"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="{language}"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="uid">urn:uuid:{uid}</dc:identifier><dc:title>{name}</dc:title><dc:language>{language}</dc:language><meta property="dcterms:modified">{mod}</meta></metadata><manifest><item id="css" href="style.css" media-type="text/css"/>'
     for k in items:
         prop=' properties="nav"' if k=='nav' else ''

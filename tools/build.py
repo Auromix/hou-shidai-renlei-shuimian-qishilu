@@ -8,7 +8,7 @@ ROOT=Path(__file__).resolve().parents[1]
 TITLE='后时代人类睡眠启示录'
 EN='Revelations from the Aftertime'
 SUB='The Book of Human Sleep'
-REPO='https://github.com/Auromix/hou-shidai-renlei-shuimian-qishilu'
+REPO='https://github.com/Auromix/sleep-in-the-aftertime'
 VOLUME=[
 ('睡过头的葬礼','The Funeral She Slept Through'),('黑石渡','Blackstone Ferry'),('鱼腹上的月亮','The Moon on a Fish’s Belly'),('夜航人的先钱','An Advance for the Night Boat'),
 ('百井港','Hundred Wells Harbor'),('吃盐的戏班','The Salt-Eating Troupe'),('替人睡觉的行当','Sleep for Hire'),('满城借火','A City in Search of a Flame'),
@@ -50,12 +50,12 @@ def status(rows):
     cn=sum(r[6] for r in rows); eng=sum(r[7] for r in rows); count=sum(bool(r[5]) for r in rows)
     final=(ROOT/'NOTES.md').exists() and cn>=1000000 and count==len(rows) and rows[-1][0]=='16'
     chinese_done=cn>=1000000 and rows[-1][0]=='16' and (ROOT/'NOTES.md').exists()
-    return (('中英双语初稿完稿' if final else ('中文初稿完稿 · 英文连载中' if chinese_done else '连载中'))+f'　·　中文 {len(rows)} 章，{cn:,} 个正文汉字　·　英文 {count} 章，{eng:,} 词',final)
+    return (('中英双语初稿已完成' if final else ('中文初稿已完成 · 英文连载中' if chinese_done else '连载中'))+f'　·　中文 {len(rows)} 章，{cn:,} 个正文汉字　·　英文 {count} 章，{eng:,} 词',final)
 def md(rows):
     info,done=status(rows)
     s=['# '+TITLE,'','## '+EN+'　·　'+SUB,'','> 陆遥在父亲的葬礼上睡了七分钟。七年后，那七分钟里长出了一座城。','','> Lu Yao slept for seven minutes at her father’s funeral. Seven years later, a city grew out of those seven minutes.','',
     '一部长篇奇幻小说。会说话的人工智能沉默了四十一年，余津城仍在每晚排印明天。校对员陆遥收到一封亡父的来信，请她睡醒后去渡口接他。','',
-    'A fantasy novel. Forty-one years after the last AI fell silent, the city of Yujin still sets tomorrow in type each night. A proofreader receives a letter from her dead father. When she wakes, will she come and meet him at the ferry?','',
+    'A fantasy novel. Forty-one years after the last AI voice fell silent, the city of Yujin still sets tomorrow in type each night. A proofreader receives a letter from her dead father. When she wakes, will she come and meet him at the ferry?','',
     info,'','[开始阅读](zh/01/01.md)　·　[Read in English](en/01/01.md)　·　[中英对照电子书 / Parallel EPUB]('+REPO+'/raw/refs/heads/main/book.epub)','']
     if (ROOT/'NOTES.md').exists() and rows[-1][0]=='16':
         s+=['[中文全本 EPUB]('+REPO+'/raw/refs/heads/main/zh.epub)'+('　·　[English EPUB]('+REPO+'/raw/refs/heads/main/en.epub)' if done else ''),'']
@@ -63,7 +63,20 @@ def md(rows):
             'The Chinese manuscript is complete in sixteen volumes. The parallel edition follows the English serial, chapter by chapter.','']
     elif not done:s+=['中文目标为一百万正文汉字。英文随连载逐章刊出，电子书收录已有双语对照的章节。','',
         'The novel is in progress. English chapters appear as they are translated. The parallel edition contains every chapter available in both languages.','']
-    if (ROOT/'NOTES.md').is_file():s+=['[创作与研究札记 / Notes on the Novel](NOTES.md)','']
+    if done:
+        count=sum(1 for r in rows for line in r[3] if line!='***')
+        s += [f'全书十六卷，中英逐段对照，共 {count:,} 组正文。每章页首与页尾均可切换语言。','',
+              f'All sixteen volumes are available in both languages. The parallel EPUB pairs {count:,} Chinese paragraphs with their English translations. Switch languages at the top or bottom of any chapter on GitHub.','']
+    if (ROOT/'NOTES.md').is_file():s+=['[创作与研究札记 / Notes on the Novel](NOTES.md)　含剧透 · Contains spoilers','']
+    if len(rows)>50:
+        s+=['<details>','<summary>按卷选读 · Jump to a volume</summary>','',
+            '| 卷 · Vol. | 中文 | English | 章 · Ch. |','| --- | --- | --- | ---: |']
+        for v in sorted({r[0] for r in rows}):
+            group=[r for r in rows if r[0]==v]
+            title,english=VOLUME[int(v)-1]
+            second=f'[{english}](en/{v}/01.md)' if group[0][5] else english
+            s.append(f'| {v} | [{title}](zh/{v}/01.md) | {second} | {len(group)} |')
+        s+=['','</details>','']
     for i,r in enumerate(rows):
         v,n,t,zh,et,en,*_=r
         if n=='01':

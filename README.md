@@ -8,19 +8,43 @@
 
 一部长篇奇幻小说。会说话的人工智能沉默了四十一年，余津城仍在每晚排印明天。校对员陆遥收到一封亡父的来信，请她睡醒后去渡口接他。
 
-A fantasy novel. Forty-one years after the last AI fell silent, the city of Yujin still sets tomorrow in type each night. A proofreader receives a letter from her dead father. When she wakes, will she come and meet him at the ferry?
+A fantasy novel. Forty-one years after the last AI voice fell silent, the city of Yujin still sets tomorrow in type each night. A proofreader receives a letter from her dead father. When she wakes, will she come and meet him at the ferry?
 
-中文初稿完稿 · 英文连载中　·　中文 425 章，1,039,387 个正文汉字　·　英文 7 章，18,335 词
+中文初稿已完成 · 英文连载中　·　中文 425 章，1,039,387 个正文汉字　·　英文 23 章，57,729 词
 
-[开始阅读](zh/01/01.md)　·　[Read in English](en/01/01.md)　·　[中英对照电子书 / Parallel EPUB](https://github.com/Auromix/hou-shidai-renlei-shuimian-qishilu/raw/refs/heads/main/book.epub)
+[开始阅读](zh/01/01.md)　·　[Read in English](en/01/01.md)　·　[中英对照电子书 / Parallel EPUB](https://github.com/Auromix/sleep-in-the-aftertime/raw/refs/heads/main/book.epub)
 
-[中文全本 EPUB](https://github.com/Auromix/hou-shidai-renlei-shuimian-qishilu/raw/refs/heads/main/zh.epub)
+[中文全本 EPUB](https://github.com/Auromix/sleep-in-the-aftertime/raw/refs/heads/main/zh.epub)
 
 中文十六卷已完稿。英文按章刊出，中英对照电子书收录已有英译的连续章节。
 
 The Chinese manuscript is complete in sixteen volumes. The parallel edition follows the English serial, chapter by chapter.
 
-[创作与研究札记 / Notes on the Novel](NOTES.md)
+[创作与研究札记 / Notes on the Novel](NOTES.md)　含剧透 · Contains spoilers
+
+<details>
+<summary>按卷选读 · Jump to a volume</summary>
+
+| 卷 · Vol. | 中文 | English | 章 · Ch. |
+| --- | --- | --- | ---: |
+| 01 | [睡过头的葬礼](zh/01/01.md) | [The Funeral She Slept Through](en/01/01.md) | 23 |
+| 02 | [黑石渡](zh/02/01.md) | Blackstone Ferry | 27 |
+| 03 | [鱼腹上的月亮](zh/03/01.md) | The Moon on a Fish’s Belly | 27 |
+| 04 | [夜航人的先钱](zh/04/01.md) | An Advance for the Night Boat | 33 |
+| 05 | [百井港](zh/05/01.md) | Hundred Wells Harbor | 22 |
+| 06 | [吃盐的戏班](zh/06/01.md) | The Salt-Eating Troupe | 23 |
+| 07 | [替人睡觉的行当](zh/07/01.md) | Sleep for Hire | 27 |
+| 08 | [满城借火](zh/08/01.md) | A City in Search of a Flame | 33 |
+| 09 | [长喉](zh/09/01.md) | The Long Throat | 22 |
+| 10 | [两个父亲的冬天](zh/10/01.md) | A Winter of Two Fathers | 22 |
+| 11 | [退潮的博物馆](zh/11/01.md) | The Museum at Low Tide | 26 |
+| 12 | [不曾出生的春天](zh/12/01.md) | The Spring That Never Was | 31 |
+| 13 | [七日之前的通缉犯](zh/13/01.md) | Wanted Seven Days Ago | 23 |
+| 14 | [桑园沉没](zh/14/01.md) | The Mulberry Grounds Go Under | 26 |
+| 15 | [醒字少一横](zh/15/01.md) | A Stroke Missing from Wake | 29 |
+| 16 | [有些明天来得很迟](zh/16/01.md) | Some Tomorrows Come Late | 31 |
+
+</details>
 
 ## 01　睡过头的葬礼 · The Funeral She Slept Through
 
@@ -31,22 +55,22 @@ The Chinese manuscript is complete in sixteen volumes. The parallel edition foll
 - 05　[先河今夜没睡好](zh/01/05.md)　·　[A Bad Night for the First River](en/01/05.md)
 - 06　[宁可少一行](zh/01/06.md)　·　[Better a Line Short](en/01/06.md)
 - 07　[早饭摊上的小官司](zh/01/07.md)　·　[A Small Dispute at the Breakfast Stall](en/01/07.md)
-- 08　[十七号的借宿客](zh/01/08.md)
-- 09　[新人下锅](zh/01/09.md)
-- 10　[亲事不成](zh/01/10.md)
-- 11　[老爷案下](zh/01/11.md)
-- 12　[关帝爷借我的船](zh/01/12.md)
-- 13　[凤爪两吃](zh/01/13.md)
-- 14　[十六条尾巴](zh/01/14.md)
-- 15　[偷半个时辰](zh/01/15.md)
-- 16　[脸上有手表的人](zh/01/16.md)
-- 17　[请把你的名字借我一用](zh/01/17.md)
-- 18　[那个人在等一场雨](zh/01/18.md)
-- 19　[第七十四张路条](zh/01/19.md)
-- 20　[一车人往水里走](zh/01/20.md)
-- 21　[给个空座](zh/01/21.md)
-- 22　[周葵的一刻钟](zh/01/22.md)
-- 23　[别把我叫醒得太早](zh/01/23.md)
+- 08　[十七号的借宿客](zh/01/08.md)　·　[A Guest for the Night at Number Seventeen](en/01/08.md)
+- 09　[新人下锅](zh/01/09.md)　·　[Into the Pot with the Bride](en/01/09.md)
+- 10　[亲事不成](zh/01/10.md)　·　[No Match](en/01/10.md)
+- 11　[老爷案下](zh/01/11.md)　·　[Under His Lordship’s Table](en/01/11.md)
+- 12　[关帝爷借我的船](zh/01/12.md)　·　[The Boat Lord Guan Lent Me](en/01/12.md)
+- 13　[凤爪两吃](zh/01/13.md)　·　[Chicken Feet Two Ways](en/01/13.md)
+- 14　[十六条尾巴](zh/01/14.md)　·　[Sixteen Tails](en/01/14.md)
+- 15　[偷半个时辰](zh/01/15.md)　·　[Stealing an Hour](en/01/15.md)
+- 16　[脸上有手表的人](zh/01/16.md)　·　[The Man with a Watch on His Face](en/01/16.md)
+- 17　[请把你的名字借我一用](zh/01/17.md)　·　[May I Borrow Your Name?](en/01/17.md)
+- 18　[那个人在等一场雨](zh/01/18.md)　·　[Waiting for Rain](en/01/18.md)
+- 19　[第七十四张路条](zh/01/19.md)　·　[The Seventy-Fourth Pass](en/01/19.md)
+- 20　[一车人往水里走](zh/01/20.md)　·　[A Busload of People Head into the Water](en/01/20.md)
+- 21　[给个空座](zh/01/21.md)　·　[A Seat, Please](en/01/21.md)
+- 22　[周葵的一刻钟](zh/01/22.md)　·　[Zhou Kui’s Quarter Hour](en/01/22.md)
+- 23　[别把我叫醒得太早](zh/01/23.md)　·　[Don’t Wake Me Too Early](en/01/23.md)
 
 ## 02　黑石渡 · Blackstone Ferry
 
