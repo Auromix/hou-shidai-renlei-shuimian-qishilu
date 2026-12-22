@@ -10,7 +10,7 @@
 
 A fantasy novel. Forty-one years after the last AI fell silent, the city of Yujin still sets tomorrow in type each night. A proofreader receives a letter from her dead father. When she wakes, will she come and meet him at the ferry?
 
-连载中　·　中文 1 章，2,691 个正文汉字　·　英文 1 章，2,290 词
+连载中　·　中文 2 章，6,129 个正文汉字　·　英文 2 章，5,146 词
 
 [开始阅读](zh/01/01.md)　·　[Read in English](en/01/01.md)　·　[中英对照电子书 / Parallel EPUB](https://github.com/Auromix/hou-shidai-renlei-shuimian-qishilu/raw/refs/heads/main/book.epub)
 
@@ -21,6 +21,7 @@ The novel is in progress. English chapters appear as they are translated. The pa
 ## 01　睡过头的葬礼 · The Funeral She Slept Through
 
 - 01　[七分钟](zh/01/01.md)　·　[Seven Minutes](en/01/01.md)
+- 02　[过江钱](zh/01/02.md)　·　[The Price of a Crossing](en/01/02.md)
 
 ---
 

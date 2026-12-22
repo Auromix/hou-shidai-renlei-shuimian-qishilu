@@ -18,7 +18,7 @@ HAN=re.compile(r'[\u3400-\u4dbf\u4e00-\u9fff\U00020000-\U0002fa1f]')
 WORD=re.compile(r"[A-Za-z]+(?:[’'-][A-Za-z]+)*")
 def source(path):
     raw=path.read_text('utf-8')
-    lines=[s.strip() for s in raw.splitlines() if s.strip() and not s.startswith('<!-- nav -->')]
+    lines=[s.strip() for s in raw.splitlines() if s.strip() and '<!-- nav -->' not in s]
     assert lines[0].startswith('# ') and len(lines)>1,path
     assert not any(s.startswith('#') for s in lines[1:]),path
     return lines[0][2:].strip(),lines[1:]
