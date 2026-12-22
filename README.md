@@ -10,7 +10,7 @@
 
 A fantasy novel. Forty-one years after the last AI fell silent, the city of Yujin still sets tomorrow in type each night. A proofreader receives a letter from her dead father. When she wakes, will she come and meet him at the ferry?
 
-连载中　·　中文 50 章，132,361 个正文汉字　·　英文 2 章，5,146 词
+连载中　·　中文 64 章，165,724 个正文汉字　·　英文 2 章，5,146 词
 
 [开始阅读](zh/01/01.md)　·　[Read in English](en/01/01.md)　·　[中英对照电子书 / Parallel EPUB](https://github.com/Auromix/hou-shidai-renlei-shuimian-qishilu/raw/refs/heads/main/book.epub)
 
@@ -73,6 +73,23 @@ The novel is in progress. English chapters appear as they are translated. The pa
 - 25　[复校](zh/02/25.md)
 - 26　[别上这一条船](zh/02/26.md)
 - 27　[从这一头到那一头](zh/02/27.md)
+
+## 03　鱼腹上的月亮 · The Moon on a Fish’s Belly
+
+- 01　[顶天一篙](zh/03/01.md)
+- 02　[看天的人](zh/03/02.md)
+- 03　[补船的](zh/03/03.md)
+- 04　[船进了屋子](zh/03/04.md)
+- 05　[十一月初八的饺子](zh/03/05.md)
+- 06　[一窝好小子](zh/03/06.md)
+- 07　[做一件父亲穿的长衫](zh/03/07.md)
+- 08　[不见面夫妻](zh/03/08.md)
+- 09　[隔壁的好日子](zh/03/09.md)
+- 10　[点灯](zh/03/10.md)
+- 11　[陶家阿狗](zh/03/11.md)
+- 12　[有人肯听的那一半](zh/03/12.md)
+- 13　[纸短](zh/03/13.md)
+- 14　[灯火最远的一家](zh/03/14.md)
 
 ---
 
