@@ -10,7 +10,7 @@
 
 A fantasy novel. Forty-one years after the last AI fell silent, the city of Yujin still sets tomorrow in type each night. A proofreader receives a letter from her dead father. When she wakes, will she come and meet him at the ferry?
 
-连载中　·　中文 23 章，66,133 个正文汉字　·　英文 2 章，5,146 词
+连载中　·　中文 36 章，99,125 个正文汉字　·　英文 2 章，5,146 词
 
 [开始阅读](zh/01/01.md)　·　[Read in English](en/01/01.md)　·　[中英对照电子书 / Parallel EPUB](https://github.com/Auromix/hou-shidai-renlei-shuimian-qishilu/raw/refs/heads/main/book.epub)
 
@@ -43,6 +43,22 @@ The novel is in progress. English chapters appear as they are translated. The pa
 - 21　[给个空座](zh/01/21.md)
 - 22　[周葵的一刻钟](zh/01/22.md)
 - 23　[别把我叫醒得太早](zh/01/23.md)
+
+## 02　黑石渡 · Blackstone Ferry
+
+- 01　[倒行船](zh/02/01.md)
+- 02　[吃人家的嘴软](zh/02/02.md)
+- 03　[夜里替人看家](zh/02/03.md)
+- 04　[三张绿票子](zh/02/04.md)
+- 05　[三尺六](zh/02/05.md)
+- 06　[摇篮街](zh/02/06.md)
+- 07　[一位父亲的发明](zh/02/07.md)
+- 08　[试船](zh/02/08.md)
+- 09　[拍两下](zh/02/09.md)
+- 10　[给孩子让个座](zh/02/10.md)
+- 11　[木头里有一座花园](zh/02/11.md)
+- 12　[来迟的客人](zh/02/12.md)
+- 13　[凭你一张嘴](zh/02/13.md)
 
 ---
 
