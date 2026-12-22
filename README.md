@@ -10,7 +10,7 @@
 
 A fantasy novel. Forty-one years after the last AI fell silent, the city of Yujin still sets tomorrow in type each night. A proofreader receives a letter from her dead father. When she wakes, will she come and meet him at the ferry?
 
-连载中　·　中文 77 章，195,489 个正文汉字　·　英文 2 章，5,146 词
+连载中　·　中文 91 章，223,875 个正文汉字　·　英文 2 章，5,146 词
 
 [开始阅读](zh/01/01.md)　·　[Read in English](en/01/01.md)　·　[中英对照电子书 / Parallel EPUB](https://github.com/Auromix/hou-shidai-renlei-shuimian-qishilu/raw/refs/heads/main/book.epub)
 
@@ -103,6 +103,23 @@ The novel is in progress. English chapters appear as they are translated. The pa
 - 25　[鱼腹上的月亮](zh/03/25.md)
 - 26　[人家问过我了](zh/03/26.md)
 - 27　[天快亮啦](zh/03/27.md)
+
+## 04　夜航人的先钱 · An Advance for the Night Boat
+
+- 01　[有人来认锅](zh/04/01.md)
+- 02　[余家人的字](zh/04/02.md)
+- 03　[一碗白饭的讣告](zh/04/03.md)
+- 04　[一屋子的连翘](zh/04/04.md)
+- 05　[先钱](zh/04/05.md)
+- 06　[活钩](zh/04/06.md)
+- 07　[阿芦的好买卖](zh/04/07.md)
+- 08　[钱家扇谱](zh/04/08.md)
+- 09　[平躺的人](zh/04/09.md)
+- 10　[被偷去的半条街](zh/04/10.md)
+- 11　[一条用过两面的街](zh/04/11.md)
+- 12　[还两张床](zh/04/12.md)
+- 13　[背风倒吹](zh/04/13.md)
+- 14　[不用来送](zh/04/14.md)
 
 ---
 
