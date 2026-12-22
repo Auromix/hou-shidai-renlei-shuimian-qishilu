@@ -10,13 +10,17 @@
 
 A fantasy novel. Forty-one years after the last AI fell silent, the city of Yujin still sets tomorrow in type each night. A proofreader receives a letter from her dead father. When she wakes, will she come and meet him at the ferry?
 
-连载中　·　中文 316 章，776,579 个正文汉字　·　英文 2 章，5,146 词
+中文初稿完稿 · 英文连载中　·　中文 425 章，1,039,387 个正文汉字　·　英文 2 章，5,146 词
 
 [开始阅读](zh/01/01.md)　·　[Read in English](en/01/01.md)　·　[中英对照电子书 / Parallel EPUB](https://github.com/Auromix/hou-shidai-renlei-shuimian-qishilu/raw/refs/heads/main/book.epub)
 
-中文目标为一百万正文汉字。英文随连载逐章刊出，电子书收录已有双语对照的章节。
+[中文全本 EPUB](https://github.com/Auromix/hou-shidai-renlei-shuimian-qishilu/raw/refs/heads/main/zh.epub)
 
-The novel is in progress. English chapters appear as they are translated. The parallel edition contains every chapter available in both languages.
+中文十六卷已完稿。英文按章刊出，中英对照电子书收录已有英译的连续章节。
+
+The Chinese manuscript is complete in sixteen volumes. The parallel edition follows the English serial, chapter by chapter.
+
+[创作与研究札记 / Notes on the Novel](NOTES.md)
 
 ## 01　睡过头的葬礼 · The Funeral She Slept Through
 
@@ -370,8 +374,129 @@ The novel is in progress. English chapters appear as they are translated. The pa
 - 30　[不替谁死](zh/12/30.md)
 - 31　[井水里的鞋印](zh/12/31.md)
 
+## 13　七日之前的通缉犯 · Wanted Seven Days Ago
+
+- 01　[井口一只狗](zh/13/01.md)
+- 02　[黄雀衔泥](zh/13/02.md)
+- 03　[求雨](zh/13/03.md)
+- 04　[大盆小盆](zh/13/04.md)
+- 05　[两张脸](zh/13/05.md)
+- 06　[一个萝卜三个印](zh/13/06.md)
+- 07　[街市头一回](zh/13/07.md)
+- 08　[家门口不收钱](zh/13/08.md)
+- 09　[任娘膝盖上的钹](zh/13/09.md)
+- 10　[无花果熟了](zh/13/10.md)
+- 11　[洪瑞娥讨一百根钉](zh/13/11.md)
+- 12　[屋梁下面一张网](zh/13/12.md)
+- 13　[退丝](zh/13/13.md)
+- 14　[戴手套吃藕](zh/13/14.md)
+- 15　[红倌人](zh/13/15.md)
+- 16　[钱枣没有偷纸](zh/13/16.md)
+- 17　[晌午不卖今天的新闻](zh/13/17.md)
+- 18　[喇叭裤子](zh/13/18.md)
+- 19　[水上席面](zh/13/19.md)
+- 20　[大鱼走路](zh/13/20.md)
+- 21　[花开各处](zh/13/21.md)
+- 22　[有一个我不肯嫁你](zh/13/22.md)
+- 23　[分水的门槛](zh/13/23.md)
+
+## 14　桑园沉没 · The Mulberry Grounds Go Under
+
+- 01　[好大一张床](zh/14/01.md)
+- 02　[长庚饭店](zh/14/02.md)
+- 03　[十万个新娘](zh/14/03.md)
+- 04　[不出门的脚](zh/14/04.md)
+- 05　[借宿的人早起](zh/14/05.md)
+- 06　[把伞还给人家](zh/14/06.md)
+- 07　[秃头老祖](zh/14/07.md)
+- 08　[轮到我的时候你就看不见了](zh/14/08.md)
+- 09　[一边三只轱辘](zh/14/09.md)
+- 10　[比馒头软](zh/14/10.md)
+- 11　[平车欠的水](zh/14/11.md)
+- 12　[陆大人的马](zh/14/12.md)
+- 13　[有楼有灶，有前后邻](zh/14/13.md)
+- 14　[照镜子要当心](zh/14/14.md)
+- 15　[做裤子的人](zh/14/15.md)
+- 16　[先拿哪一间](zh/14/16.md)
+- 17　[鸽子欠的一觉](zh/14/17.md)
+- 18　[垫脚纸](zh/14/18.md)
+- 19　[通缉的是哪个陆遥](zh/14/19.md)
+- 20　[脚泡莫混做花押](zh/14/20.md)
+- 21　[十七号上的小旗](zh/14/21.md)
+- 22　[怕黄的，怕黑的](zh/14/22.md)
+- 23　[请在床前留一道缝](zh/14/23.md)
+- 24　[天井的借据](zh/14/24.md)
+- 25　[炉膛](zh/14/25.md)
+- 26　[桑园沉没](zh/14/26.md)
+
+## 15　醒字少一横 · A Stroke Missing from Wake
+
+- 01　[你那头听得见么](zh/15/01.md)
+- 02　[你长了几颗牙了](zh/15/02.md)
+- 03　[一张纸老起来](zh/15/03.md)
+- 04　[柔软的铁](zh/15/04.md)
+- 05　[西油脚下](zh/15/05.md)
+- 06　[余下一担油](zh/15/06.md)
+- 07　[哪个排的队](zh/15/07.md)
+- 08　[空铺的价钱](zh/15/08.md)
+- 09　[一个顶六个](zh/15/09.md)
+- 10　[脚下有条街](zh/15/10.md)
+- 11　[人往低处走](zh/15/11.md)
+- 12　[叫醒他](zh/15/12.md)
+- 13　[过了初八就不许剪头发](zh/15/13.md)
+- 14　[对不上](zh/15/14.md)
+- 15　[两个名字的坟](zh/15/15.md)
+- 16　[七十二只门环](zh/15/16.md)
+- 17　[送灯的人](zh/15/17.md)
+- 18　[油灯](zh/15/18.md)
+- 19　[请将这个字摘掉](zh/15/19.md)
+- 20　[还阳](zh/15/20.md)
+- 21　[红鸡蛋](zh/15/21.md)
+- 22　[有人替你睡过了](zh/15/22.md)
+- 23　[坐七路到终点](zh/15/23.md)
+- 24　[熄一盏](zh/15/24.md)
+- 25　[夜雾](zh/15/25.md)
+- 26　[备一只空船](zh/15/26.md)
+- 27　[最好的那件衣裳](zh/15/27.md)
+- 28　[醒字少一横](zh/15/28.md)
+- 29　[满城都是桥](zh/15/29.md)
+
+## 16　有些明天来得很迟 · Some Tomorrows Come Late
+
+- 01　[第八天](zh/16/01.md)
+- 02　[死人的门面](zh/16/02.md)
+- 03　[一颗糖](zh/16/03.md)
+- 04　[没熟的果子](zh/16/04.md)
+- 05　[两捆信](zh/16/05.md)
+- 06　[三十七颗钉](zh/16/06.md)
+- 07　[窗口有人](zh/16/07.md)
+- 08　[今夜不上工](zh/16/08.md)
+- 09　[失物](zh/16/09.md)
+- 10　[船票官司](zh/16/10.md)
+- 11　[禁夜](zh/16/11.md)
+- 12　[借你一觉](zh/16/12.md)
+- 13　[到底的客人](zh/16/13.md)
+- 14　[一个字三文](zh/16/14.md)
+- 15　[正好差三堵墙](zh/16/15.md)
+- 16　[三闹钟](zh/16/16.md)
+- 17　[走路来的人](zh/16/17.md)
+- 18　[将来](zh/16/18.md)
+- 19　[笑破一张脸](zh/16/19.md)
+- 20　[吃过饭没有](zh/16/20.md)
+- 21　[钥匙](zh/16/21.md)
+- 22　[巷口两声](zh/16/22.md)
+- 23　[两个半月](zh/16/23.md)
+- 24　[认领](zh/16/24.md)
+- 25　[宝贝](zh/16/25.md)
+- 26　[初一](zh/16/26.md)
+- 27　[例外](zh/16/27.md)
+- 28　[余钱一文](zh/16/28.md)
+- 29　[留白的地方](zh/16/29.md)
+- 30　[有些明天来得很迟](zh/16/30.md)
+- 31　[等你睡醒](zh/16/31.md)
+
 ---
 
-本书以人工智能辅助创作和翻译。人物、城市和技术均属虚构。仅统计中文小说正文的汉字，排除标题、导航、标点、数字、英译及札记。运行 `python3 tools/build.py` 可核对篇章、统计字数、重建目录和电子书。
+本书以人工智能辅助创作和翻译。人物、城市和技术均属虚构。仅统计中文小说正文的汉字，排除标题、导航、标点、数字、英译及札记。运行 `python3 tools/build.py` 可核对篇章、统计字数、重建目录和双语版电子书。运行 `python3 tools/editions.py` 可另行生成单语版。
 
-Written and translated with AI assistance. The characters, places and technologies are fictional. Counts exclude titles, navigation and notes. The Chinese and English texts are counted separately.
+Written and translated with AI assistance. The characters, places and technologies are fictional. Counts exclude titles, navigation and notes. The Chinese and English texts are counted separately. Run `python3 tools/build.py` for the parallel edition and `python3 tools/editions.py` for single-language editions.

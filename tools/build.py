@@ -44,18 +44,24 @@ def data():
         seq=[int(r[1]) for r in rows if r[0]==vol]
         assert seq==list(range(1,len(seq)+1)),(vol,seq)
     assert len(list((ROOT/'en').glob('??/??.md')))==sum(bool(r[5]) for r in rows)
+    assert all(r[5] for r in rows[:sum(bool(r[5]) for r in rows)]), 'a gap in the translation'
     return rows
 def status(rows):
     cn=sum(r[6] for r in rows); eng=sum(r[7] for r in rows); count=sum(bool(r[5]) for r in rows)
     final=(ROOT/'NOTES.md').exists() and cn>=1000000 and count==len(rows) and rows[-1][0]=='16'
-    return (('全书初稿' if final else '连载中')+f'　·　中文 {len(rows)} 章，{cn:,} 个正文汉字　·　英文 {count} 章，{eng:,} 词',final)
+    chinese_done=cn>=1000000 and rows[-1][0]=='16' and (ROOT/'NOTES.md').exists()
+    return (('中英双语初稿完稿' if final else ('中文初稿完稿 · 英文连载中' if chinese_done else '连载中'))+f'　·　中文 {len(rows)} 章，{cn:,} 个正文汉字　·　英文 {count} 章，{eng:,} 词',final)
 def md(rows):
     info,done=status(rows)
     s=['# '+TITLE,'','## '+EN+'　·　'+SUB,'','> 陆遥在父亲的葬礼上睡了七分钟。七年后，那七分钟里长出了一座城。','','> Lu Yao slept for seven minutes at her father’s funeral. Seven years later, a city grew out of those seven minutes.','',
     '一部长篇奇幻小说。会说话的人工智能沉默了四十一年，余津城仍在每晚排印明天。校对员陆遥收到一封亡父的来信，请她睡醒后去渡口接他。','',
     'A fantasy novel. Forty-one years after the last AI fell silent, the city of Yujin still sets tomorrow in type each night. A proofreader receives a letter from her dead father. When she wakes, will she come and meet him at the ferry?','',
     info,'','[开始阅读](zh/01/01.md)　·　[Read in English](en/01/01.md)　·　[中英对照电子书 / Parallel EPUB]('+REPO+'/raw/refs/heads/main/book.epub)','']
-    if not done:s+=['中文目标为一百万正文汉字。英文随连载逐章刊出，电子书收录已有双语对照的章节。','',
+    if (ROOT/'NOTES.md').exists() and rows[-1][0]=='16':
+        s+=['[中文全本 EPUB]('+REPO+'/raw/refs/heads/main/zh.epub)'+('　·　[English EPUB]('+REPO+'/raw/refs/heads/main/en.epub)' if done else ''),'']
+        if not done:s+=['中文十六卷已完稿。英文按章刊出，中英对照电子书收录已有英译的连续章节。','',
+            'The Chinese manuscript is complete in sixteen volumes. The parallel edition follows the English serial, chapter by chapter.','']
+    elif not done:s+=['中文目标为一百万正文汉字。英文随连载逐章刊出，电子书收录已有双语对照的章节。','',
         'The novel is in progress. English chapters appear as they are translated. The parallel edition contains every chapter available in both languages.','']
     if (ROOT/'NOTES.md').is_file():s+=['[创作与研究札记 / Notes on the Novel](NOTES.md)','']
     for i,r in enumerate(rows):
@@ -64,8 +70,8 @@ def md(rows):
             z,e=VOLUME[int(v)-1];s+=['## '+v+'　'+z+' · '+e,'']
         s.append(f'- {n}　[{t}](zh/{v}/{n}.md)'+(f'　·　[{et}](en/{v}/{n}.md)' if en else ''))
         if i+1==len(rows) or rows[i+1][0]!=v:s+=['']
-    s+=['---','','本书以人工智能辅助创作和翻译。人物、城市和技术均属虚构。仅统计中文小说正文的汉字，排除标题、导航、标点、数字、英译及札记。运行 `python3 tools/build.py` 可核对篇章、统计字数、重建目录和电子书。','',
-        'Written and translated with AI assistance. The characters, places and technologies are fictional. Counts exclude titles, navigation and notes. The Chinese and English texts are counted separately.','']
+    s+=['---','','本书以人工智能辅助创作和翻译。人物、城市和技术均属虚构。仅统计中文小说正文的汉字，排除标题、导航、标点、数字、英译及札记。运行 `python3 tools/build.py` 可核对篇章、统计字数、重建目录和双语版电子书。运行 `python3 tools/editions.py` 可另行生成单语版。','',
+        'Written and translated with AI assistance. The characters, places and technologies are fictional. Counts exclude titles, navigation and notes. The Chinese and English texts are counted separately. Run `python3 tools/build.py` for the parallel edition and `python3 tools/editions.py` for single-language editions.','']
     (ROOT/'README.md').write_text('\n'.join(s),'utf-8')
 CSS="""@charset "UTF-8";
 body{margin:5% 6%;font-family:serif;line-height:1.75;}
