@@ -2,7 +2,7 @@
 
 > 一项有益的工作，在夜里十一点五十分完成了。谁说它也必须在这一分钟抵达？
 
-连载初稿 · 19 卷已有正文 · 151 章 · 正文 306,606 汉字 · 目标 1,000,000 汉字（30.66%）
+连载初稿 · 21 卷已有正文 · 195 章 · 正文 407,470 汉字 · 目标 1,000,000 汉字（40.75%）
 
 [从第一章读起](manuscript/01/01.md)　·　[按问题选章](GUIDE.md)　·　[半夜醒了，先读这一页](manuscript/04/01.md)　·　[下载离线电子书](https://github.com/Auromix/hou-shidai-renlei-shuimian-qishilu/raw/refs/heads/main/book.epub)
 
@@ -218,12 +218,33 @@
 
 ## 卷 17　一座城的二十四小时
 
-- 01　[十二点，收音机里有个人在刷牙](manuscript/17/01.md)
+- 01　[十二点，电话里有个人在刷牙](manuscript/17/01.md)
 - 02　[十四点，扫帚停在一棵树下](manuscript/17/02.md)
+- 03　[十六点，什么时候该把人叫醒](manuscript/17/03.md)
+- 04　[十八点，请在早饭和晚饭之间画一道线](manuscript/17/04.md)
+- 05　[二十点，今晚有两座西山](manuscript/17/05.md)
+- 06　[二十二点，电来了](manuscript/17/06.md)
+- 07　[零点，她还想听一段天气](manuscript/17/07.md)
+- 08　[一点钟，请您再念一遍我的家乡](manuscript/17/08.md)
+- 09　[两点，水声要从哪里算起](manuscript/17/09.md)
+- 10　[四点，一只没有加糖的面包](manuscript/17/10.md)
+- 11　[六点，早市上卖两种早晨](manuscript/17/11.md)
+- 12　[七点，捡起一根筷子的人](manuscript/17/12.md)
 
 ## 卷 18　睡眠研究的证据
 
 - 01　[还给标题五个被删掉的词](manuscript/18/01.md)
+- 02　[一千万小时，来自多少种早晨](manuscript/18/02.md)
+- 03　[十点五十九分的法庭](manuscript/18/03.md)
+- 04　[要数没来上课的人](manuscript/18/04.md)
+- 05　[当两把尺都没有撒谎](manuscript/18/05.md)
+- 06　[一条折扣消息里的分母](manuscript/18/06.md)
+- 07　[括号里的一百四十七和三百九十三](manuscript/18/07.md)
+- 08　[同一个人借住两个晚上](manuscript/18/08.md)
+- 09　[在森林图里认路](manuscript/18/09.md)
+- 10　[月亮来了几次](manuscript/18/10.md)
+- 11　[将信封寄给昨天](manuscript/18/11.md)
+- 12　[找回那个逗号](manuscript/18/12.md)
 
 ## 卷 19　疲惫和困倦之间
 
@@ -235,6 +256,35 @@
 - 06　[半夜突然醒来，心跳得快极了](manuscript/19/06.md)
 - 07　[门已关好，疑问还在](manuscript/19/07.md)
 - 08　[唱片翻面以后](manuscript/19/08.md)
+- 09　[当一个人忽然不觉得需要睡觉](manuscript/19/09.md)
+- 10　[把那条语音留在星期天](manuscript/19/10.md)
+- 11　[可以不把那天再讲一遍](manuscript/19/11.md)
+- 12　[从沙发到床，有多少件事](manuscript/19/12.md)
+- 13　[这间安静的录音室里有什么声音](manuscript/19/13.md)
+- 14　[下午四点，电话转到谁那里](manuscript/19/14.md)
+
+## 卷 22　夜里不必交卷
+
+- 01　[一家文印店收到的最后一稿](manuscript/22/01.md)
+- 02　[简历上空着的那一年](manuscript/22/02.md)
+- 03　[考前最后一晚值多少分](manuscript/22/03.md)
+- 04　[交稿时间究竟是哪一天](manuscript/22/04.md)
+- 05　[少的那笔钱，在哪一天少](manuscript/22/05.md)
+- 06　[最孝顺的人睡在哪一间](manuscript/22/06.md)
+- 07　[照片上请把我还给我](manuscript/22/07.md)
+
+## 卷 37　明日的卧室
+
+- 01　[请带一个明天就走的人来](manuscript/37/01.md)
+- 02　[两盏灯为什么非得认识](manuscript/37/02.md)
+- 03　[谁准你把我早叫二十分钟](manuscript/37/03.md)
+- 04　[这一段不知道](manuscript/37/04.md)
+- 05　[你把我的膝盖借去干什么](manuscript/37/05.md)
+- 06　[让房间替机器让一让](manuscript/37/06.md)
+- 07　[收到和赶到](manuscript/37/07.md)
+- 08　[清晨请不要告诉我，我在害怕](manuscript/37/08.md)
+- 09　[枕头下的赞助商](manuscript/37/09.md)
+- 10　[谁看过那三万场雨](manuscript/37/10.md)
 
 ## 关于这份书稿
 

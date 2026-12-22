@@ -8,7 +8,7 @@ from zipfile import ZipFile
 from catalog import HAN, NOTES, ROOT, read
 from epub import validate
 
-LINK=re.compile(r'\]\((https?://[^\s]+?)\)(?=[^\w/.)]|$)')
+LINK=re.compile(r'\]\((https?://[^\s]+?)\)(?=[^a-zA-Z0-9_/.)]|$)')
 
 def check():
     chapters=read()

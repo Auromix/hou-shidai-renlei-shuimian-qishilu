@@ -40,7 +40,7 @@ def page(title,content):
 def inline(s,refs=()):
     s=escape(s)
     s=re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',s)
-    s=re.sub(r'\[([^\]]+)\]\((https?://[^\s]+?)\)(?=[^\w/.)]|$)',r'<a href="\2">\1</a>',s)
+    s=re.sub(r'\[([^\]]+)\]\((https?://[^\s]+?)\)(?=[^a-zA-Z0-9_/.)]|$)',r'<a href="\2">\1</a>',s)
     def cite(m):
         k=m.group(1)
         return '<a class="cite" href="#note'+k+'">['+k+']</a>' if k in refs else m.group(0)
