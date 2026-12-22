@@ -2,9 +2,9 @@
 
 > 一项有益的工作，在夜里十一点五十分完成了。谁说它也必须在这一分钟抵达？
 
-连载初稿 · 12 卷已有正文 · 84 章 · 正文 150,441 汉字 · 目标 1,000,000 汉字（15.04%）
+连载初稿 · 13 卷已有正文 · 95 章 · 正文 172,626 汉字 · 目标 1,000,000 汉字（17.26%）
 
-[从第一章读起](manuscript/01/01.md)　·　[半夜醒了，先读这一页](manuscript/04/01.md)　·　[下载离线电子书](https://github.com/Auromix/hou-shidai-renlei-shuimian-qishilu/raw/refs/heads/main/book.epub)
+[从第一章读起](manuscript/01/01.md)　·　[按问题选章](GUIDE.md)　·　[半夜醒了，先读这一页](manuscript/04/01.md)　·　[下载离线电子书](https://github.com/Auromix/hou-shidai-renlei-shuimian-qishilu/raw/refs/heads/main/book.epub)
 
 我们能让机器在我们睡着后继续工作，也能让它在一分钟内叫醒整座楼。这本书关心两件可以分开做的事。让工作继续，让人安心离开。
 
@@ -78,6 +78,7 @@
 - 02　[总有人肯听到最后](manuscript/05/02.md)
 - 03　[到底要不要叫醒老秦](manuscript/05/03.md)
 - 04　[可以只交出那一行吗](manuscript/05/04.md)
+- 05　[已经叫醒的那个人](manuscript/05/05.md)
 
 ## 卷 06　睡着以后，我还是谁
 
@@ -141,12 +142,25 @@
 - 02　[提前到达的星期五](manuscript/11/02.md)
 - 03　[叫我一声，快到站的时候](manuscript/11/03.md)
 - 04　[差旅单上少报的一夜](manuscript/11/04.md)
+- 05　[病床旁边那把椅子](manuscript/11/05.md)
+- 06　[球场上的一条白线](manuscript/11/06.md)
+- 07　[暂住到月底](manuscript/11/07.md)
+- 08　[哪一天，别处才成了家](manuscript/11/08.md)
 
 ## 卷 12　别的生命怎样睡
 
 - 01　[水母的一夜，从哪个动词写起](manuscript/12/01.md)
 - 02　[坐在最外面的那只鸭子](manuscript/12/02.md)
 - 03　[一只鸟的旺季](manuscript/12/03.md)
+- 04　[海面和海底之间有一张床](manuscript/12/04.md)
+- 05　[给树懒改一改名次](manuscript/12/05.md)
+- 06　[家里还有一位睡者](manuscript/12/06.md)
+
+## 卷 13　带着疑问走进睡眠中心
+
+- 01　[在候诊室里，做一道关于自己的选择题](manuscript/13/01.md)
+- 02　[借给你一只不报时的表](manuscript/13/02.md)
+- 03　[今晚睡在这里，半夜要上厕所怎么办](manuscript/13/03.md)
 
 ## 关于这份书稿
 

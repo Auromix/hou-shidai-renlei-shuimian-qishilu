@@ -2,6 +2,7 @@
 import re
 from pathlib import Path
 from collections import Counter
+from routes import index_md
 
 ROOT = Path(__file__).resolve().parents[1]
 TITLE = '后时代人类睡眠启示录'
@@ -21,6 +22,30 @@ VOLUMES = {
     '13': '带着疑问走进睡眠中心',
     '14': '汉语中的夜晚',
     '15': '梦醒以后留下什么',
+    '16': '明天开门的公司',
+    '17': '一座城的二十四小时',
+    '18': '睡眠研究的证据',
+    '19': '疲惫和困倦之间',
+    '20': '可以休息的建筑',
+    '21': '时间的地理学',
+    '22': '夜里不必交卷',
+    '23': '一百年前的床头',
+    '24': '白天的大脑',
+    '25': '安静也能是公共服务',
+    '26': '夜晚的故事怎样流传',
+    '27': '身体的其他时间表',
+    '28': '生病以后，天怎样亮',
+    '29': '没有夜晚的工厂',
+    '30': '幕后的时钟',
+    '31': '说晚安的练习',
+    '32': '孤独的人怎样入夜',
+    '33': '谁测量了夜晚',
+    '34': '不再被数字催眠',
+    '35': '一周里不同的星期天',
+    '36': '睡眠之外的歇息',
+    '37': '明日的卧室',
+    '38': '写给二十年后的信',
+    '39': '醒来之前',
 }
 NOTES = '## 注释与延伸阅读'
 HAN = re.compile(r'[\u3400-\u4dbf\u4e00-\u9fff\U00020000-\U0002fa1f]')
@@ -59,7 +84,7 @@ def catalog():
     status = f'连载初稿 · {volumes} 卷已有正文 · {len(c)} 章 · 正文 {total:,} 汉字 · 目标 1,000,000 汉字（{total/10000:.2f}%）'
     print(status)
     s = ['# '+TITLE, '', '> 一项有益的工作，在夜里十一点五十分完成了。谁说它也必须在这一分钟抵达？', '',
-        status,'','[从第一章读起](manuscript/01/01.md)　·　[半夜醒了，先读这一页](manuscript/04/01.md)']
+        status,'','[从第一章读起](manuscript/01/01.md)　·　[按问题选章](GUIDE.md)　·　[半夜醒了，先读这一页](manuscript/04/01.md)']
     if (ROOT/'book.epub').exists():
         s[-1]+='　·　[下载离线电子书](https://github.com/Auromix/hou-shidai-renlei-shuimian-qishilu/raw/refs/heads/main/book.epub)'
     s += ['','我们能让机器在我们睡着后继续工作，也能让它在一分钟内叫醒整座楼。这本书关心两件可以分开做的事。让工作继续，让人安心离开。','','## 按你此刻的处境读','','| 此刻的疑问 | 建议起点 |','| --- | --- |']
@@ -78,5 +103,6 @@ def catalog():
         '只统计 manuscript 目录中各章正文的汉字，排除标题、注释、书目、标点、数字与拉丁字母。目录、读书札记、电子书副本和未写章节均不计入。运行 `python3 tools/catalog.py` 可复算。']
     if (ROOT/'READING.md').exists():
         s += ['','[带着问题选书](READING.md)']
+    (ROOT/'GUIDE.md').write_text(index_md(c),encoding="utf-8")
     (ROOT/'README.md').write_text('\n'.join(s)+'\n',encoding='utf-8')
 if __name__ == '__main__': catalog()

@@ -3,6 +3,7 @@ from pathlib import Path
 from html import escape
 import re, zipfile, datetime, io, posixpath
 from xml.etree import ElementTree as ET
+from routes import live
 from catalog import ROOT,TITLE,VOLUMES,NOTES,read,catalog
 
 css = """
@@ -86,6 +87,13 @@ def build():
     files['title.xhtml']=page(TITLE,'<section class="cover" epub:type="titlepage"><p class="subtitle">睡眠指导书　／　连载初稿</p><div class="rule"></div><h1>后时代<br/>人类睡眠<br/>启示录</h1><p>当机器永远在线，<br/>人如何安心睡去？</p><div class="rule"></div><p>'+status+'</p></section>')
     files['intro.xhtml']=page('给读者','<p class="kicker">翻开这本书以前</p><h1>给读者</h1><p>现在已经很晚了？你可以从<a href="ch0401.xhtml">《半夜两点，先把问题问小一点》</a>开始，也可以直接合上这本书。</p><p>如果你在为家人的呼吸担心，请读<a href="ch0404.xhtml">《鼾声忽然停下的那一刻》</a>。如果深夜的工作消息总是送到枕边，请从<a href="ch0101.xhtml">一封家书</a>开始。</p><p>本书面向成年读者，使用 AI 辅助研究与撰写。人物对话和叙事场景除注明来自史料或研究外均为虚构。各章文末列出研究与读物，打开外部资料需要联网。</p><p>这是尚未经过独立临床审校的部分初稿，目标为一百万正文汉字。书中健康信息供科普与就诊准备使用，不能替代医疗服务。困倦时请勿驾驶或操作危险设备。若有人失去反应、严重呼吸困难，请立即联系当地急救服务。</p>')
     toc=['<nav epub:type="toc" id="toc"><h1>目录</h1><ol><li><a href="intro.xhtml">给读者</a></li>']
+    paths=['<h1>从一个问题开始</h1>']
+    for heading,items in live(chapters):
+        paths.append('<h2>'+escape(heading)+'</h2>')
+        for q,key,note,title,path in items:
+            paths.append('<p><a href="ch'+key+'.xhtml"><strong>'+escape(q)+'</strong></a><br/>'+escape(note)+'</p>')
+    files['guide.xhtml']=page('从一个问题开始',''.join(paths))
+    toc.append('<li><a href="guide.xhtml">从一个问题开始</a></li>')
     for vol in vols:
         toc.append(f'<li><a href="ch{vol}01.xhtml"><strong>卷 {vol}　{VOLUMES[vol]}</strong></a><ol>')
         for (v,n),(title,count,path,src) in chapters.items():
@@ -103,7 +111,7 @@ def build():
         files['reading.xhtml']=page('带着问题选书','\n'.join(parts))
         toc.append('<li><a href="reading.xhtml"><strong>附录　带着问题选书</strong></a></li>')
     files['nav.xhtml']=page('目录','\n'.join(toc)+'</ol></nav>')
-    order=['title.xhtml','intro.xhtml','nav.xhtml']+[p for p in files if p.startswith('ch') or p=='reading.xhtml']
+    order=['title.xhtml','intro.xhtml','nav.xhtml','guide.xhtml']+[p for p in files if p.startswith('ch') or p=='reading.xhtml']
     manifest=['<item id="css" href="style.css" media-type="text/css"/>']
     spine=[]
     for name in order:
