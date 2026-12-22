@@ -2,7 +2,7 @@
 
 > 一项有益的工作，在夜里十一点五十分完成了。谁说它也必须在这一分钟抵达？
 
-连载初稿 · 9 卷已有正文 · 47 章 · 正文 87,617 汉字 · 目标 1,000,000 汉字（8.76%）
+连载初稿 · 9 卷已有正文 · 48 章 · 正文 88,829 汉字 · 目标 1,000,000 汉字（8.88%）
 
 [从第一章读起](manuscript/01/01.md)　·　[半夜醒了，先读这一页](manuscript/04/01.md)　·　[下载离线电子书](https://github.com/Auromix/hou-shidai-renlei-shuimian-qishilu/raw/refs/heads/main/book.epub)
 
@@ -81,6 +81,7 @@
 - 04　[晚饭和躺下之间](manuscript/07/04.md)
 - 05　[球场九点才有空](manuscript/07/05.md)
 - 06　[浴室里那十分钟](manuscript/07/06.md)
+- 07　[同一间卧室的三种天气](manuscript/07/07.md)
 
 ## 卷 08　同一间屋里的两种清晨
 
@@ -90,7 +91,7 @@
 
 ## 卷 09　在一生里学会睡觉
 
-- 01　[母亲在第几节课起床](manuscript/09/01.md)
+- 01　[河马那本书，后来讲到哪儿](manuscript/09/01.md)
 - 02　[四张床，三种明天](manuscript/09/02.md)
 - 03　[第一份工资买下来几站路](manuscript/09/03.md)
 - 04　[给还没有来的孩子腾地方](manuscript/09/04.md)
